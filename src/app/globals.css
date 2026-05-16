@@ -1,4 +1,4 @@
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
 }
@@ -45,5 +45,307 @@ a {
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+} */
+
+
+
+
+
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.space {
+  margin: 0px 10%;
+  min-height: 90vh;
+  text-align: center;
+}
+
+h3 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 80px;
+  border-bottom: 4px solid red;
+  display: inline-block;
+}
+/* Nav */
+nav {
+  display: flex;
+  align-items: center;
+  padding: 18px 0;
+  justify-content: space-around;
+  position: fixed;
+  background-color: #fff;
+  width: 100%;
+  border-bottom: 1px solid #808080;
+  box-shadow: 1px 1px 5px #808080;
+}
+
+.nav-item {
+  list-style: none;
+  display: flex;
+  width: 60%;
+  justify-content: space-around;
+  margin: 0;
+}
+
+#logo {
+  color: red;
+}
+
+.nav-item a {
+  font-size: 18px;
+  color: #000;
+  font-weight: 600;
+}
+
+.nav-item a:hover {
+  padding-bottom: 5px;
+  border-bottom: 3px solid red;
+}
+
+/* Home */
+#Home {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero_content img {
+  height: 150px;
+  width: auto;
+  border-radius: 50%;
+  background-color: #dbdbdb;
+  margin-bottom: 20px;
+}
+
+.hero_content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero_content p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #585858;
+}
+
+.bottom {
+  display: inline-block;
+  background-color: red;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.bottom:hover {
+  background-color: darkred;
+  transform: translateY(-3px);
+}
+
+.socials p {
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.socials a {
+  color: darkred;
+  margin: 0 15px;
+  font-size: 24px;
+}
+
+.socials a:hover {
+  color: red;
+}
+
+.socials p:hover {
+  transform: translateY(-3px);
+}
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.about_left {
+  width: 40%;
+}
+
+.about_left > img {
+  width: 100%;
+  height: auto;
+}
+
+.about_right {
+  width: 40%;
+  text-align: justify;
+}
+
+h4 {
+  font-size: 30px;
+  font-weight: 600;
+  padding-bottom: 30px;
+}
+
+/* SKILLS */
+.skills-set {
+  display: flex;
+  align-items: center;
+  width: 340px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px gray;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.skills-set img{
+  width: auto;
+  height: 40px;
+}
+
+.skills-name {
+  display: flex;
+  margin-bottom: 0px;
+  justify-content: space-between;
+}
+
+.skills-content {
+  width: 100%;
+  padding: 0 5px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 7px;
+  background-color: #bebebe;
+  border-radius: 5px;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  background-color: red;
+  border-radius: 5px;
+  transition: width 3s ease;
+}
+
+.skill-box {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.skills-set-col {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 15px;
+  box-shadow: 10px 1px 10px gray;
+}
+
+.skills-set-col img{
+  width: auto;
+  height: 40px;
+}
+/* Contact */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.contact-input {
+  width: 350px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid #606060;
+}
+
+.contact-bottom {
+  padding: 10px 35px;
+  font-size: 20px;
+  border-radius: 5px;
+  background-color: red;
+  color: #fff;
+  border: none;
+}
+/* footer */
+
+footer {
+  display: flex;
+  background-color: #e2e2e2;
+  padding: 20px 10%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer i {
+  font-size: 25px;
+  margin: 0 10px;
+  color: red;
+}
+
+/* Mobile */
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #000;
+  margin: 4px 0;
+}
+
+@media (max-width: 768px) {
+  nav {
+    justify-content: space-between;
+    padding: 16px 20px;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .nav-item {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    background-color: #fff;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 5px 5px #80808034;
+    transition: max-height 1s ease;
+  }
+
+  .nav-item li {
+    padding: 15px 0;
+  }
+
+ .active{
+    max-height: 300px
   }
 }

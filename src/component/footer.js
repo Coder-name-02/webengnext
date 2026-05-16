@@ -6,7 +6,7 @@ export default function Footer() {
             <a href=""><i className="bi bi-youtube"></i></a>
             <a href=""><i className="bi bi-github"></i></a>
         </div>
-        <p> &copy 2026 Eg.All Rights Reserved.</p>
+        <p> copy 2026 Eg.All Rights Reserved.</p>
     </footer>
     )
 }
